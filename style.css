@@ -1,0 +1,339 @@
+
+* {
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.layout {
+    border: 2px solid #d6e4e5;
+    padding: 10px;
+    background-color: #f1f5f4;
+    font-family: Arial, sans-serif;
+}
+
+.logoDiv {
+    padding: 10px;
+    color: #ffffff;
+    background-color: #164e63;
+    font-family: 'Lucida Sans', sans-serif;
+}
+
+header {
+    display: flex;
+    border: 1px solid #164e63;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #164e63;
+    padding: 10px;
+}
+
+header nav a {
+    padding: 0 15px;
+    background-color: transparent;
+    color: #ecfeff;
+}
+
+.home {
+    text-decoration: none;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+.navbar2 {
+    border: 1px solid #cbdedd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #d9eeee;
+    padding: 12px;
+}
+
+.navbar2 a {
+    font-size: 17px;
+    padding: 0 35px;
+    text-decoration: none;
+    color: #164e63;
+    font-family: Arial, sans-serif;
+}
+
+.navbar2 button {
+    background-color: #0d9488;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main {
+    padding: 30px;
+    border: 1px solid #d6e4e5;
+    background-color: #f1f5f4;
+}
+
+main h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #164e63;
+}
+
+.gridbox {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.product {
+    border: 1px solid #cbdedd;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    color: #334155;
+}
+
+.product img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.product h3 {
+    margin: 12px 0;
+    color: #164e63;
+}
+
+.product p {
+    color: #0d9488;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #164e63;
+    color: #ecfeff;
+}
+
+.buttons {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cart {
+    background-color: #d9eeee;
+    color: #164e63;
+    padding: 9px 14px;
+    border: 1px solid #164e63;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buy {
+    background-color: #0d9488;
+    color: white;
+    padding: 9px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* 576px less mobile devices */
+/* 577px-768px tablet Devices */
+/* 769px-992px Small screens */
+/* 993px-1200px normal screens */
+
+
+/* Mobile devices */
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navbar2 {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .navbar2 a {
+    padding: 5px 10px;
+    font-size: 15px;
+  }
+
+  .gridbox {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .buttons {
+    flex-wrap: wrap;
+  }
+}
+
+
+/* Home Page */
+
+.welcome {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #d9eeee;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    margin: 12px;
+    color: #334155;
+}
+
+.welcome button {
+    margin-top: 15px;
+}
+
+/* About Page */
+
+.about-section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px 0;
+    border: 1px solid #cbdedd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.about-section h3 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* Contact Page */
+
+.contact-section {
+    background-color: white;
+    padding: 25px;
+    margin-top: 30px;
+    border: 1px solid #cbdedd;
+    border-radius: 8px;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-section label {
+    color: #164e63;
+    font-weight: bold;
+}
+
+.contact-section input,
+.contact-section textarea {
+    border: 1px solid #cbdedd;
+    padding: 12px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section button {
+    width: fit-content;
+    margin-top: 10px;
+}
+
+/* Tablet Devices */
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .gridbox {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar2 a {
+        padding: 0 12px;
+    }
+}
+
+/* Small Screens */
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .gridbox {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navbar2 a {
+        padding: 0 18px;
+    }
+}
+
+/* Dark Mode */
+
+.dark-mode .layout {
+    background-color: #0f172a;
+}
+
+.dark-mode main {
+    background-color: #0f172a;
+}
+
+.dark-mode main h2 {
+    color: white;
+}
+
+.dark-mode .product {
+    background-color: #1e293b;
+    color: white;
+}
+
+.dark-mode .product h3 {
+    color: #67e8f9;
+}
+
+.dark-mode .navbar2 {
+    background-color: #1e293b;
+}
+
+.dark-mode .navbar2 a {
+    color: white;
+}
+
+.dark-mode .welcome {
+    background-color: #1e293b;
+}
+
+.dark-mode .about-section {
+    background-color: #1e293b;
+    color: white;
+}
+
+.dark-mode .contact-section {
+    background-color: #1e293b;
+    color: white;
+}
